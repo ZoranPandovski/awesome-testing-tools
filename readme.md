@@ -173,6 +173,7 @@ Following use cases could be valid for the contract testing in consumer and prov
 
 ## QA Resources
 
+- [QA-ace](https://qa-ace.com/en) - ISTQB exam preparation platform with a free cross-certification glossary, certification guides, and an interactive exam simulator.
 - [QAPractices](https://qapractices.com/) - Curated QA platform with free test cases, checklists, templates, AI prompts and guides for API, web, mobile, security, accessibility and performance testing.
 
 ## Contributing
