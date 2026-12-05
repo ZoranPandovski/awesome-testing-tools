@@ -174,6 +174,7 @@ Following use cases could be valid for the contract testing in consumer and prov
 ## QA Resources
 
 - [QAPractices](https://qapractices.com/) - Curated QA platform with free test cases, checklists, templates, AI prompts and guides for API, web, mobile, security, accessibility and performance testing.
+- [Questionnaire Screenshot Handoff](https://kit.chcbz.net/collections/commerce/questionnaire-full-page-capture-handoff.html) - Free walkthrough for capturing a multi-step form on desktop and mobile and checking the delivered files against a fictional state index.
 
 ## Contributing
 
