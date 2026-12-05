@@ -169,6 +169,7 @@ Following use cases could be valid for the contract testing in consumer and prov
 - [RestQA](https://github.com/restqa/restqa) - REST API testing framework based on Gherkin for local microservice testing.
 - [Specmatic](https://specmatic.io/) - An open source contract testing tool that allows developers to turn API specifications (such as OpenAPI or AsyncAPI) into executable specifications.
 - [Spiderhash](https://spiderhash.io/) - Webhook debugging and request inspection tool for capturing, inspecting, and troubleshooting inbound webhook deliveries with replay-friendly workflows for API integrations.
+- [Vibecode Anything](https://github.com/nguyenthanhthe/vibecode-anything) - Open-source, zero-dependency differential contract verification tool (CLI, stdio MCP server, and GitHub Action) that ingests OpenAPI, GraphQL, Bruno, Postman, HAR, and live references into locked holdout vaults and verifies rebuilds across API, CLI, web, repo, image, and video domains.
 - [WireMock](https://wiremock.org/) - A popular, open-source tool and Java library for creating flexible mock multi-protocol APIs that allows developers to stub responses, verify requests, and inject faults for local testing. Also offers a paid cloud offering (WireMock Cloud), which is a managed, hosted version that adds an intuitive web UI, team collaboration, enterprise-grade features like chaos testing and API security, and unlimited scalability and usage.
 
 ## QA Resources
