@@ -115,6 +115,7 @@
 - [Robolectric](http://robolectric.org/) - Open source test framework for Android. It provides faster unit-testing by running tests inside JVM.
 - [Sherlo](https://github.com/sherlo-io/sherlo) - Visual testing platform for React Native Storybook. It captures screenshots on iOS and Android simulators in the cloud and detects visual changes automatically.
 - [tapflow](https://github.com/jo-duchan/tapflow) - Self-hosted mobile QA tool that streams iOS simulators and Android emulators to the browser for team-wide testing without local setup.
+- [TestMu Embody](https://www.testmuai.com/embody/) - Real iPhones, real Android phones, Android emulators and iOS simulators (plus Macs and Linux desktops) leased by the minute to AI agents through a hosted MCP server. The agent installs a build, drives the screen and reads device logs, and the device is wiped after each lease.
 
 ## Penetration Testing Tools
 
