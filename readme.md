@@ -100,6 +100,7 @@
 - [Jmeter](http://jmeter.apache.org/) - The Apache JMeter™ application is open source software, a 100% pure Java application designed to load test functional behavior and measure performance. It was originally designed for testing Web Applications but has since expanded to other test functions.
 - [LoadUI](https://www.soapui.org/) - Scriptless Load Testing for REST & SOAP APIs.
 - [Locust](https://locust.io/) - Define user behaviour with Python code, and swarm your system with millions of simultaneous users.
+- [PerfStation](https://perfstation.com) - Self-hosted analysis of JMeter, k6 and Locust results, built to catch performance regressions even when tests pass. Detectors look for latency spikes, synchronized slowdowns, gradual degradation and more (proprietary, with a free edition).
 - [th2-loader](https://exactpro.com/test-tools/th2-loader) - Enterprise-grade load and simulation platform for exchanges, trading venues, market data systems, and post-trade infrastructures. It combines high-volume load generation, failover testing, production-data replay, protocol-aware simulation, and reconciliation to identify performance, resilience and correctness defects under realistic market stress. It supports FIX, ITCH, OUCH, FAST, REST, WebSocket, and proprietary protocols.
 - [WAPT](https://www.loadtestingtool.com/) - Test the Performance of Web Applications Under Load.
 
