@@ -106,7 +106,7 @@
 
 ## Mobile Testing Tools
 
-- [9lives](https://github.com/Quality-Max/9lives-runner) - Test native Android apps and UIKit apps on iOS Simulator with a shared TypeScript API. Both drivers are experimental.
+- [9lives](https://github.com/Quality-Max/9lives-runner) - Test native apps with Playwright Test using experimental Android instrumentation and iOS Simulator XCTest drivers. No Appium server required.
 - [Appium](http://appium.io/) - Open source test automation framework for use with native, hybrid and mobile web apps. It drives iOS, Android, and Windows apps using the WebDriver protocol.
 - [Espresso](https://developer.android.com/training/testing/espresso) - Mobile testing tool for the enterprises. As an open-source tool, it's very easy to use, and it can extend within that working environment.
 - [Experitest](https://experitest.com/) - Perform continuous web and mobile app testing to accelerate release cycles and increase quality.
