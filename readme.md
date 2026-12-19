@@ -20,6 +20,7 @@
 ## Automated Testing Tools
 
 - [Agent QA](https://github.com/vostride/agent-qa) - Self-improving QA agent for natural-language web/mobile tests, persistent test memory, and self-healing flows.
+- [api-sla-gate](https://github.com/oskerine/api-sla-gate) - GitHub Action and CLI for declarative API smoke, contract and SLA gates in CI: status, header, JSON path and JSON Schema checks plus p50-p99 latency and error-rate budgets.
 - [Athena](https://athena-oss.github.io/) - Automation platform with a plugin architecture that allows you to easily create and share services.
 - [Ava](https://github.com/avajs/ava) - Test runner for Node.js with a concise API, detailed error output, process isolation, and support for new language features.
 - [BitDive](https://bitdive.io/) - Zero-code API testing platform for Java/Kotlin. Captures runtime behavior (HTTP, SQL, methods), auto-generates mocks from real traffic, and enables Live Context Replay for regression testing and debugging.
