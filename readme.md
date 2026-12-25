@@ -156,6 +156,7 @@ Accessibility testing ensures that web applications and websites are usable by p
 | Lighthouse | [🔗](https://developer.chrome.com/docs/lighthouse) | Free | An open-source automated tool by Google for improving the quality of web pages. Includes accessibility audits powered by axe-core alongside performance, SEO, and best practices checks. Built into Chrome DevTools. |
 | Pa11y | [🔗](https://pa11y.org/) | Free | An open-source command-line accessibility testing tool that runs automated tests against web pages using HTML CodeSniffer and axe-core. Supports WCAG 2.1 AA/AAA and Section 508 standards, with multiple reporters and CI/CD integration. |
 | RatedWithAI | [🔗](https://ratedwithai.com/) | Free/Paid | An AI-powered website accessibility scanner that checks against WCAG 2.2 and ADA standards. Provides instant compliance reports with actionable remediation steps. Supports single page scans and full site monitoring. |
+| SignalForge WCAG 2.2 accessibility checker | [🔗](https://signalforgeapps.com/tools/accessibility-checker/) | Free | A free, no-signup first-pass WCAG 2.2 Level A/AA check of a public URL, with a score and the issues it finds. Automated checks cover only part of WCAG. |
 | WAVE | [🔗](https://wave.webaim.org/) | Free | A suite of evaluation tools that helps authors make their web content more accessible to individuals with disabilities. Developed by WebAIM, it provides visual feedback about the accessibility of web content by injecting icons and indicators into the page. |
 
 ## Contract Testing Tools
