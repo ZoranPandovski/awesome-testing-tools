@@ -170,6 +170,7 @@ Following use cases could be valid for the contract testing in consumer and prov
 - [Specmatic](https://specmatic.io/) - An open source contract testing tool that allows developers to turn API specifications (such as OpenAPI or AsyncAPI) into executable specifications.
 - [Spiderhash](https://spiderhash.io/) - Webhook debugging and request inspection tool for capturing, inspecting, and troubleshooting inbound webhook deliveries with replay-friendly workflows for API integrations.
 - [WireMock](https://wiremock.org/) - A popular, open-source tool and Java library for creating flexible mock multi-protocol APIs that allows developers to stub responses, verify requests, and inject faults for local testing. Also offers a paid cloud offering (WireMock Cloud), which is a managed, hosted version that adds an intuitive web UI, team collaboration, enterprise-grade features like chaos testing and API security, and unlimited scalability and usage.
+- [XRechnung 3.0.2 ERP Acceptance Tests](https://github.com/Liebreich-Software/xrechnung-3-0-2-erp-acceptance-tests) - Open-source contract and regression test suite for German XRechnung 3.0.2 (UBL/CII) and ZUGFeRD 2.3 (PDF/A-3) e-invoice exports: 10 synthetic invalid/valid fixture pairs, unified diffs, negative runner integrity tests, and offline KoSIT or Python pre-flight runner (CC0-1.0 fixtures, MIT runner).
 
 ## QA Resources
 
