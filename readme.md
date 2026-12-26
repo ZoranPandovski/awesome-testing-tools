@@ -119,6 +119,7 @@
 ## Penetration Testing Tools
 
 - [Aircrack-ng](https://www.aircrack-ng.org/) - Comprehensive collection of utilities for analyzing the weaknesses in a WiFi network. The tool allows you to monitor the security of your WiFi network by capturing data packets and exporting them to text files for further analysis. You can also verify the performance of WiFi cards through capture and injection.
+- [Barrion](https://barrion.io/ai-pentesting) - Commercial agentic pentesting for web applications and APIs. AI agents test the running app on demand or on a schedule, and findings are checked against it before they're reported.
 - [Burp Suite](https://portswigger.net/burp/) - Graphical tool and integrated platform for testing Web application security. Its various tools work seamlessly together to support the entire testing process, from initial mapping and analysis of an application's attack surface, to finding and exploiting security vulnerabilities.
 - [John-the-ripper](https://www.openwall.com/john/) - John the Ripper is an open source tool that cracks encryption and carries out brute force password attacks. It can crack passwords using lists of common words in over 20 languages, custom keyword lists, using mangling rules to try different variations of each word. It is a very robust tool that can run on a local machine for as long as needed to crack a set of passwords.
 - [Kali Linux](https://www.kali.org/) - Penetration testing and security auditing Linux distribution, a complete re-build of BackTrack adhering to Debian development standards.
