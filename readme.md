@@ -102,7 +102,7 @@
 - [Locust](https://locust.io/) - Define user behaviour with Python code, and swarm your system with millions of simultaneous users.
 - [th2-loader](https://exactpro.com/test-tools/th2-loader) - Enterprise-grade load and simulation platform for exchanges, trading venues, market data systems, and post-trade infrastructures. It combines high-volume load generation, failover testing, production-data replay, protocol-aware simulation, and reconciliation to identify performance, resilience and correctness defects under realistic market stress. It supports FIX, ITCH, OUCH, FAST, REST, WebSocket, and proprietary protocols.
 - [WAPT](https://www.loadtestingtool.com/) - Test the Performance of Web Applications Under Load.
-- [MiniPerf](https://github.com/MaxoPerf/miniperf) - Deterministic AI tests for APIs, browsers and load, written in plain English and YAML.
+- [MiniPerf](https://github.com/MaxoPerf/miniperf) - Deterministic AI tests for APIs, browsers and load, written in plain English and YAML. Also runs existing JMeter, k6, Gatling and Locust tests.
 
 
 ## Mobile Testing Tools
