@@ -154,6 +154,8 @@ Accessibility testing ensures that web applications and websites are usable by p
 
 ## Contract Testing Tools
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CI release validation and ABI compatibility checks for Wasm npm modules built from Blood code; runs as a GitHub Action to fail CI on breaking ABI changes (MIT).
+
 Contract testing becomes applicable as soon as you have two services that need to be communicated. It becomes crucial in microservices world, where multiple services have to interact with each other.
 
 Following use cases could be valid for the contract testing in consumer and provider world:
