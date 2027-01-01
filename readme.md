@@ -178,3 +178,5 @@ Following use cases could be valid for the contract testing in consumer and prov
 ## Contributing
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
+- [pytest-ctrf-report](https://github.com/vovanmix-oss/pytest-ctrf-report) - Pytest plugin generating standard CTRF JSON, SARIF, and Markdown step-summary test reports.
+- [har-kit](https://github.com/vovanmix-oss/har-kit) - Zero-dependency TypeScript HAR 1.2 validator, secret sanitizer, and trace analyzer.
